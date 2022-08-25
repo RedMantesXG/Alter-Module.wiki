@@ -24,5 +24,5 @@ To import both;
 `from alter import string, list`
 
 
-
+*For attributes please visit "Attributes page"
 
