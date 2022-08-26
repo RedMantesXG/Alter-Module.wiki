@@ -5,15 +5,15 @@
          This method reverses any string placed in the first parameter.
          This method only takes one parameter & returns a string.
 
-           e.g;
+     e.g;
 
-           `x = "hello"`
+    `x = "ok"`
 
-           `reverse_x = string.reverse(x)`
+    `reverse_x = string.reverse(x)`
 
-           `print(reverse_x)`
+    `print(reverse_x)`
 
-            output: olleh
+    output: ko
 
 
 
